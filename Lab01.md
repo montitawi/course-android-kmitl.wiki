@@ -2,7 +2,7 @@
 
 ```
 git clone <url>
-git add.
+git add .
 git commit -m "Your message"
 git push origin master
 
