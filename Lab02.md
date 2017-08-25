@@ -15,7 +15,7 @@ http://www.akexorcist.com/2016/04/why-do-we-need-to-know-about-activity-life-cyc
 
 ### ID 
 ```
--ไว้บอกว่าเราจะแก้ไขที่<setจุดที่จะแก้(มั้ง)> View หรือ View Grup ไหน
+-ไว้บอกว่าเราจะแก้ไขที่<setจุดที่จะแก้(มั้ง)> View หรือ View Group ไหน
 ```
 ### Layout
 ```
