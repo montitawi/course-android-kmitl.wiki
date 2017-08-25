@@ -29,5 +29,6 @@ Android Studio --> tools --> Android --> Layout Inspector
 ### การทำงาน
 ```
 ทำงานแบบ Asynchronous โดยมี Main Thread และ Background Thread
-Background Thread จะทำส่วน Blocking Operation อยู่เบื้องหลัง ***android oreo ต้องระวังอันนี้***
+Background Thread จะทำส่วน Blocking Operation อยู่เบื้องหลัง 
+***android oreo ต้องระวังอันนี้***
 ```
