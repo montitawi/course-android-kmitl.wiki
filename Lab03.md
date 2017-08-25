@@ -32,3 +32,8 @@ Android Studio --> tools --> Android --> Layout Inspector
 Background Thread จะทำส่วน Blocking Operation อยู่เบื้องหลัง 
 ***android oreo ต้องระวังอันนี้***
 ```
+### UI/UX Library
+```
+https://github.com/wasabeef/awesome-android-ui
+https://android-arsenal.com/
+```
