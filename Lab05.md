@@ -2,3 +2,6 @@
 * อยู่ใน activity (ViewGroup - parent   for Fragment View)
 * มี lifecycle ของตัวเอง
 * เมื่อ fragment ซ้อนกันเยอะๆ user จะไม่เห็น 
+* ถ้าใช้ add จะทำการเพิ่ม fragment ขึ้นไปบน stack เฉพาะของตัว fragment เอง (เห็นภาพซ้อนกัน)
+* Replace จะทำการ pop fragment ตัวบนสุด และเอาตัวเองพร้มสีของพื้นหลังของ activity มาวางข้างบนสุดของ stack
+* Backstact จะเรียงซ้อนกันเป็นชั้นๆ
