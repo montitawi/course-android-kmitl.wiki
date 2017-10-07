@@ -14,3 +14,6 @@
 
 * Lifecycle FRAGMENT
 ![](http://1.bp.blogspot.com/-pJ8YfeTRpnQ/VGHxKkd1dPI/AAAAAAAAqUU/fXqV-VBBunk/s1600/005.jpg)
+
+## Source
+* http://www.akexorcist.com/2014/11/lets-fragment-lifecycle.html
