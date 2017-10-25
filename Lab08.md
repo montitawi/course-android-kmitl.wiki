@@ -7,4 +7,18 @@
 ![](https://i.imgur.com/UKDSFRj.png)
 * การสื่อสารในการเก็บ Requirement เป็นสิ่งสำคัญ !
 
+## Document to help remember
 
+![](https://i.imgur.com/z1hr9R1.png)
+
+* WHY
+* HOW
+* WHAT
+
+## ATDD
+
+![](https://i.imgur.com/joT5XAN.png)
+
+![](https://i.imgur.com/Z0oT8om.jpg)
+
+![](https://i.imgur.com/U6tuPCn.png)
