@@ -31,3 +31,15 @@
 ```
 Android UI Test ซึ่งสร้างโดยทีมพัฒนาของ Google 
 ```
+## API ของ Espresso
+![](http://www.somkiat.cc/wp-content/uploads/2015/03/Screen-Shot-2558-03-27-at-9.39.14-AM.png)
+
+## Espresso มีความสามารถอะไรบ้าง ?
+```
+ทำงานอยู่บน Android Instrument Framework
+ใช้งานได้กับ Emulator และ มือถือจริงๆ
+ใช้งาน Hamcrest matcher library ซึ่งเราสามารถ custom ได้ด้วย
+มีความน่าเชื่อถือสูงเลยนะ เพราะว่าการทำงานมันจะ sync กับ UI Thread
+```
+## ETC.
+* http://www.somkiat.cc/android-ui-test-with-espresso/
