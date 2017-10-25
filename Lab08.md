@@ -22,3 +22,7 @@
 ![](https://i.imgur.com/Z0oT8om.jpg)
 
 ![](https://i.imgur.com/U6tuPCn.png)
+* บอกการทำงานของแต่ส่วนว่ามีกรทำงานอะไรบ้าง
+
+![](https://i.imgur.com/TwxDkMc.png)
+* บอกสถานะของการทำงานว่าทำงานได้หรือไม่ได้
