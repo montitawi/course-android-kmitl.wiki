@@ -6,8 +6,9 @@
 
 ## RoomDatabase
 ```
-**Room’s core components**
-* Database
-* Entity
-* DAO
+Room’s core components
+- Database
+- Entity
+- DAO
+
 ```
