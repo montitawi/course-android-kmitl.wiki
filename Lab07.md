@@ -48,5 +48,6 @@ Add Internet permission
 * RecyclerView
 * https://nuuneoi.com/blog/blog.php?read_id=758
 * https://devahoy.com/posts/android-l-recycler-view-md/
+* http://www.akexorcist.com/2016/12/recycler-view-with-complex-dash-line.html
 * Glide
 * https://nuuneoi.com/blog/blog.php?read_id=808
