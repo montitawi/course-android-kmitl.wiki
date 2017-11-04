@@ -7,7 +7,8 @@
 ## Shared Preferences
 ```
 Shared Preferences เป็นคลาสที่ใช้สำหรับเก็บข้อมูลถาวรที่เป็นค่าของตัวแปรธรรมดาๆ 
-อย่างเช่น Boolean Integer หรือ Float เป็นต้น ดังนั้นอยากจะเก็บค่าของตัวแปรก็แนะนำให้ใช้คลาสตัวนี้แทน
+อย่างเช่น Boolean Integer หรือ Float เป็นต้น ดังนั้นอยากจะเก็บค่าของตัวแปรก็แนะนำ
+ให้ใช้คลาสตัวนี้แทน
 โดย Shared Preferences จะมีอยู่ด้วยกันสองแบบคือ Shared Preferences กับ Preferences
 ```
 ![](http://3.bp.blogspot.com/-Iqc8X1Hyrk8/VAfVLGAJa9I/AAAAAAAAmtY/11vJEa_wVZs/s1600/001.png)
