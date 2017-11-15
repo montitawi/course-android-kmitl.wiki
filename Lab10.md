@@ -20,5 +20,7 @@ Teardown (ทำการคืน resource ต่างๆ ให้ระบ�
 
 
 ## Sources 
-http://www.akexorcist.com/2015/05/very-simple-unit-test-on-android-studio.html
-http://www.somkiat.cc/junit-good-struture/
+* http://www.akexorcist.com/2015/05/very-simple-unit-test-on-android-studio.html
+* http://www.somkiat.cc/junit-good-struture/
+* http://www.somkiat.cc/java-validate-data-with-no-if/
+* http://www.w3ii.com/th/junit/junit_quick_guide.html
